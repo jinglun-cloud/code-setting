@@ -1,0 +1,52 @@
+disabled:
+  - id: antfu.browse-lite
+    uuid: 00000000-0000-0000-0000-000000000000
+  - id: dbaeumer.vscode-eslint
+    uuid: 00000000-0000-0000-0000-000000000000
+  - id: dsznajder.es7-react-js-snippets
+    uuid: 00000000-0000-0000-0000-000000000000
+  - id: esbenp.prettier-vscode
+    uuid: 96fa4707-6983-4489-b7c5-d5ffdfdcce90
+  - id: firefox-devtools.vscode-firefox-debug
+    uuid: 00000000-0000-0000-0000-000000000000
+enabled:
+  - id: alefragnani.project-manager
+    uuid: 1b747f06-3789-4ebd-ac99-f1fe430c3347
+  - id: antfu.goto-alias
+    uuid: 11d92849-00ea-4f8e-b0e4-d28f3ce65652
+  - id: charliermarsh.ruff
+    uuid: c2ca9b43-fa38-44fc-928e-5125970b9c00
+  - id: crsx.sync-pack
+    uuid: 2dd99632-dff9-4854-8f51-f51edb96852e
+  - id: detachhead.basedpyright
+    uuid: 249aa903-c0c5-4eb3-9deb-06895c663b8b
+  - id: eamodio.gitlens
+    uuid: 4de763bd-505d-4978-9575-2b7696ecf94e
+  - id: lakshits11.best-themes-redefined
+    uuid: c3b1038a-d886-4317-940c-01b7c3fdcf3b
+  - id: ms-python.debugpy
+    uuid: 4bd5d2c9-9d65-401a-b0b2-7498d9f17615
+  - id: ms-python.python
+    uuid: f1f59ae4-9318-4f3c-a9b5-81b2eaa5f8a5
+  - id: ms-python.vscode-python-envs
+    uuid: b41d8e8a-b6d4-4202-8f07-7189bdda81be
+  - id: oxc.oxc-vscode
+    uuid: 1303f9b3-746c-42de-869c-5f72364302f5
+  - id: pranaygp.vscode-css-peek
+    uuid: 0b8f8d63-11a2-4194-969c-ca7488b3413a
+  - id: ReprEng.csv
+    uuid: f2e80b0c-f33b-40ca-a3a5-bdaf53823a83
+  - id: ritwickdey.LiveServer
+    uuid: 46cc5bbd-b098-4568-9b87-f91e07d26f2d
+  - id: streetsidesoftware.code-spell-checker
+    uuid: f6dbd813-b0a0-42c1-90ea-10dde9d925a7
+  - id: usernamehw.errorlens
+    uuid: 9d8c32ab-354c-4daf-a9bf-20b633734435
+  - id: Vue.volar
+    uuid: a95ee795-1576-4ffa-acda-8d6e6a95c584
+  - id: WallabyJs.console-ninja
+    uuid: 6a994cdf-21a5-4e80-b0a5-601acdad9bf9
+  - id: xyz.local-history
+    uuid: 25adc849-5c3a-4dca-95b3-55a6461077ee
+  - id: zokugun.cron-tasks
+    uuid: b7bbbbd5-7a39-4312-87aa-ef6a41de67fb
